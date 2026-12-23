@@ -1,4 +1,7 @@
-"""Write the one-line late excuse to /output/entry.txt."""
+"""Write the one-line late excuse (70 chars) to /output/entry.txt.
+
+Ready on time, undone by keys that chose the couch as their new home.
+"""
 
 import os
 
